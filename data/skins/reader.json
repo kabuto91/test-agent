@@ -1,0 +1,50 @@
+{
+  "id": "reader",
+  "name": "论稿",
+  "description": "学术严谨——纯白背景，无图文字卡片，Split Hero，像学术刊物一样严肃",
+  "tokens": {
+    "colors": {
+      "base": { "bg": "#ffffff", "text": "#1a1a1a", "muted": "#8a8a8a", "border": "#d4d4d4" },
+      "primary": { "DEFAULT": "#1a1a1a", "hover": "#404040", "light": "#f2f2f2" },
+      "accent": { "DEFAULT": "#7f1d1d", "hover": "#5c1313" },
+      "surface": { "card": "#fafafa", "sidebar": "#f5f5f5", "header": "#ffffff", "footer": "#1a1a1a" }
+    },
+    "typography": {
+      "heading": { "family": "\"Noto Serif SC\", serif", "weight": 600, "scale": [2.5, 1.75, 1.375, 1.125], "letterSpacing": "0", "transform": "none" },
+      "body": { "family": "\"Noto Serif SC\", serif", "size": "1rem", "lineHeight": 1.9 },
+      "mono": { "family": "\"Noto Sans Mono\", monospace" }
+    },
+    "spacing": {
+      "container": { "maxWidth": "90rem", "padding": "0 4rem" },
+      "gap": { "xs": "0.5rem", "sm": "1rem", "md": "1.5rem", "lg": "2.5rem" },
+      "section": { "top": "3rem", "bottom": "3rem" }
+    },
+    "effects": {
+      "radius": { "sm": "0", "md": "0", "lg": "0", "full": "0" },
+      "shadow": { "card": "none", "elevated": "none" },
+      "blur": "0",
+      "borderWidth": "1px",
+      "borderStyle": "solid"
+    },
+    "decorations": {
+      "dividerStyle": "solid",
+      "dividerHeight": "1px",
+      "heroOverlay": false,
+      "cardBorder": true,
+      "headerBorder": true
+    }
+  },
+  "layout": {
+    "home": { "template": "full-width", "hero": true, "columns": 1 },
+    "article": { "template": "standard", "showToc": true }
+  },
+  "slots": {
+    "header": { "variant": "centered", "fullWidth": true, "showSearch": true },
+    "article-card": { "variant": "card", "showImage": false, "showExcerpt": true, "hoverEffect": "none", "border": true },
+    "sidebar": { "position": "none", "variant": "minimal", "sections": [] },
+    "hero": { "style": "split", "showSearch": false, "align": "left" },
+    "footer": { "variant": "simple", "border": true },
+    "pagination": { "variant": "prev-next", "align": "center" }
+  },
+  "css": "::selection { background: #1a1a1a; color: #fff; } html { scroll-behavior: smooth; } body { text-rendering: optimizeLegibility; } a { text-decoration-thickness: 1px; text-underline-offset: 3px; }"
+}

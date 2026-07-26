@@ -1,0 +1,50 @@
+{
+  "id": "mosaic",
+  "name": "霓虹",
+  "description": "赛博冷感——深炭底色，青色霓虹发光，3列竖图瀑布流，锐利几何",
+  "tokens": {
+    "colors": {
+      "base": { "bg": "#0b0c10", "text": "#e2e8f0", "muted": "#5b6370", "border": "#1f2230" },
+      "primary": { "DEFAULT": "#00e5ff", "hover": "#00b8d4", "light": "#0a1e2e" },
+      "accent": { "DEFAULT": "#ff2d55", "hover": "#d91a40" },
+      "surface": { "card": "#13141c", "sidebar": "#0f1018", "header": "transparent", "footer": "#07080c" }
+    },
+    "typography": {
+      "heading": { "family": "\"Noto Sans SC\", sans-serif", "weight": 300, "scale": [3, 2, 1.5, 1.125], "letterSpacing": "0.1em", "transform": "uppercase" },
+      "body": { "family": "\"Noto Sans SC\", sans-serif", "size": "0.875rem", "lineHeight": 1.7 },
+      "mono": { "family": "\"Noto Sans Mono\", monospace" }
+    },
+    "spacing": {
+      "container": { "maxWidth": "90rem", "padding": "0 1.5rem" },
+      "gap": { "xs": "0.5rem", "sm": "1rem", "md": "1.25rem", "lg": "2rem" },
+      "section": { "top": "2rem", "bottom": "3rem" }
+    },
+    "effects": {
+      "radius": { "sm": "4px", "md": "8px", "lg": "12px", "full": "9999px" },
+      "shadow": { "card": "0 4px 24px rgba(0,229,255,0.08)", "elevated": "0 8px 40px rgba(0,229,255,0.15)" },
+      "blur": "12px",
+      "borderWidth": "0",
+      "borderStyle": "solid"
+    },
+    "decorations": {
+      "dividerStyle": "solid",
+      "dividerHeight": "1px",
+      "heroOverlay": true,
+      "cardBorder": false,
+      "headerBorder": false
+    }
+  },
+  "layout": {
+    "home": { "template": "masonry", "hero": false, "columns": 3 },
+    "article": { "template": "wide", "showToc": false }
+  },
+  "slots": {
+    "header": { "variant": "overlay", "fullWidth": true, "showSearch": true },
+    "article-card": { "variant": "overlay", "showImage": true, "showExcerpt": false, "imageAspectRatio": "3/4", "hoverEffect": "glow", "border": false },
+    "sidebar": { "position": "none", "variant": "minimal", "sections": [] },
+    "hero": { "style": "minimal", "showSearch": false, "align": "center" },
+    "footer": { "variant": "social", "border": false },
+    "pagination": { "variant": "load-more", "align": "center" }
+  },
+  "css": "::selection { background: #00e5ff; color: #0b0c10; } html { scroll-behavior: smooth; } @keyframes pulseGlow { 0%, 100% { box-shadow: 0 0 20px rgba(0,229,255,0.1); } 50% { box-shadow: 0 0 30px rgba(0,229,255,0.25); } }"
+}

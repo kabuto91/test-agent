@@ -1,0 +1,50 @@
+{
+  "id": "magazine",
+  "name": "浮光",
+  "description": "高街时尚——深色绒面底，复古粉紫，超大排版，全屏 Hero + 双列叠加卡片",
+  "tokens": {
+    "colors": {
+      "base": { "bg": "#0d0d10", "text": "#f5f0eb", "muted": "#7a7370", "border": "#1f1c1a" },
+      "primary": { "DEFAULT": "#c47ac0", "hover": "#a85ea4", "light": "#1e1420" },
+      "accent": { "DEFAULT": "#6d8f6f", "hover": "#527354" },
+      "surface": { "card": "#161418", "sidebar": "#111015", "header": "transparent", "footer": "#08080a" }
+    },
+    "typography": {
+      "heading": { "family": "\"Playfair Display\", serif", "weight": 800, "scale": [4, 2.75, 1.75, 1.25], "letterSpacing": "-0.01em", "transform": "none" },
+      "body": { "family": "\"Noto Sans SC\", sans-serif", "size": "0.9375rem", "lineHeight": 1.8 },
+      "mono": { "family": "\"Noto Sans Mono\", monospace" }
+    },
+    "spacing": {
+      "container": { "maxWidth": "80rem", "padding": "0 2rem" },
+      "gap": { "xs": "0.75rem", "sm": "1.25rem", "md": "2rem", "lg": "3rem" },
+      "section": { "top": "4rem", "bottom": "4rem" }
+    },
+    "effects": {
+      "radius": { "sm": "0", "md": "0", "lg": "0", "full": "9999px" },
+      "shadow": { "card": "0 4px 24px rgba(0,0,0,0.5)", "elevated": "0 8px 48px rgba(0,0,0,0.6)" },
+      "blur": "16px",
+      "borderWidth": "0",
+      "borderStyle": "solid"
+    },
+    "decorations": {
+      "dividerStyle": "gradient",
+      "dividerHeight": "1px",
+      "heroOverlay": true,
+      "cardBorder": false,
+      "headerBorder": false
+    }
+  },
+  "layout": {
+    "home": { "template": "card-grid", "hero": true, "columns": 2 },
+    "article": { "template": "standard", "showToc": true }
+  },
+  "slots": {
+    "header": { "variant": "overlay", "fullWidth": true, "showSearch": true },
+    "article-card": { "variant": "overlay", "showImage": true, "showExcerpt": false, "imageAspectRatio": "16/10", "hoverEffect": "scale", "border": false },
+    "sidebar": { "position": "right", "variant": "sticky", "sections": ["categories", "tags"] },
+    "hero": { "style": "full-screen", "showSearch": true, "align": "center", "overlay": true },
+    "footer": { "variant": "detailed", "border": true },
+    "pagination": { "variant": "load-more", "align": "center" }
+  },
+  "css": "::selection { background: #c47ac0; color: #0d0d10; } html { scroll-behavior: smooth; } @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }"
+}

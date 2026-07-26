@@ -1,0 +1,49 @@
+{
+  "id": "minimal",
+  "name": "素白",
+  "description": "禅意留白——窄列居中，无图无装饰，只有文字本身的呼吸感",
+  "tokens": {
+    "colors": {
+      "base": { "bg": "#f8f6f2", "text": "#1c1c1a", "muted": "#b8b0a5", "border": "#e8e4dd" },
+      "primary": { "DEFAULT": "#1c1c1a", "hover": "#3a3a36", "light": "#f0ede8" },
+      "accent": { "DEFAULT": "#8b7355", "hover": "#6d5a42" },
+      "surface": { "card": "#ffffff", "sidebar": "#f8f6f2", "header": "#f8f6f2", "footer": "#1c1c1a" }
+    },
+    "typography": {
+      "heading": { "family": "\"Noto Serif SC\", serif", "weight": 400, "scale": [2, 1.5, 1.25, 1.125], "letterSpacing": "0.05em", "transform": "none" },
+      "body": { "family": "\"Noto Serif SC\", serif", "size": "0.9375rem", "lineHeight": 2 },
+      "mono": { "family": "\"Noto Sans Mono\", monospace" }
+    },
+    "spacing": {
+      "container": { "maxWidth": "40rem", "padding": "0 2rem" },
+      "gap": { "xs": "0.75rem", "sm": "1.5rem", "md": "2.5rem", "lg": "4rem" },
+      "section": { "top": "4rem", "bottom": "4rem" }
+    },
+    "effects": {
+      "radius": { "sm": "0", "md": "0", "lg": "0", "full": "0" },
+      "shadow": { "card": "none", "elevated": "none" },
+      "blur": "0",
+      "borderWidth": "0",
+      "borderStyle": "solid"
+    },
+    "decorations": {
+      "dividerStyle": "solid",
+      "dividerHeight": "1px",
+      "heroOverlay": false,
+      "cardBorder": false,
+      "headerBorder": false
+    }
+  },
+  "layout": {
+    "home": { "template": "centered", "hero": false, "columns": 1 },
+    "article": { "template": "minimal", "showToc": false }
+  },
+  "slots": {
+    "header": { "variant": "minimal", "fullWidth": false, "showSearch": false },
+    "article-card": { "variant": "minimal", "showImage": false, "showExcerpt": false, "border": false, "hoverEffect": "none" },
+    "sidebar": { "position": "none", "variant": "minimal", "sections": [] },
+    "hero": { "style": "minimal", "showSearch": false, "align": "center" },
+    "footer": { "variant": "minimal", "border": false }
+  },
+  "css": "::selection { background: #e8e4dd; color: #1c1c1a; } html { scroll-behavior: smooth; }"
+}

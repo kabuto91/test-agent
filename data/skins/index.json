@@ -1,0 +1,53 @@
+{
+  "activeSkinId": "magazine",
+  "skins": [
+    {
+      "id": "minimal",
+      "name": "极简白",
+      "description": "干净、留白、专注于阅读",
+      "createdAt": "2026-07-25T00:00:00.000Z"
+    },
+    {
+      "id": "magazine",
+      "name": "杂志风",
+      "description": "大图、网格、沉浸式浏览",
+      "createdAt": "2026-07-25T00:00:00.000Z"
+    },
+    {
+      "id": "diary",
+      "name": "日记本",
+      "description": "时间线布局，温暖米色，适合个人日志",
+      "createdAt": "2026-07-26T00:00:00.000Z"
+    },
+    {
+      "id": "classic",
+      "name": "经典",
+      "description": "右侧边栏，横向文章卡片，标准信息型博客",
+      "createdAt": "2026-07-26T00:00:00.000Z"
+    },
+    {
+      "id": "mosaic",
+      "name": "马赛克",
+      "description": "暗色瀑布流卡片，竖图叠加，视觉类内容",
+      "createdAt": "2026-07-26T00:00:00.000Z"
+    },
+    {
+      "id": "reader",
+      "name": "阅读",
+      "description": "全宽文章流，Split Hero，文字卡片，专注阅读",
+      "createdAt": "2026-07-26T00:00:00.000Z"
+    },
+    {
+      "id": "pitch",
+      "name": "发布会",
+      "description": "落地页风格，渐变 Hero + 特色卡片，个人品牌",
+      "createdAt": "2026-07-26T00:00:00.000Z"
+    },
+    {
+      "id": "skin-1785082450356",
+      "name": "漫次元",
+      "description": "波普漫画风，高饱和撞色、粗黑描边与硬阴影，充满活力的二次元视觉体验",
+      "createdAt": "2026-07-26T16:14:10.358Z"
+    }
+  ]
+}

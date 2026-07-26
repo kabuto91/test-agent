@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Users, FileText, ChevronLeft, Menu } from "lucide-react";
+import { Users, FileText, Palette, ChevronLeft, Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { useJuejinStore } from "@/stores/juejin-store";
@@ -13,6 +13,7 @@ import { useState } from "react";
 const navItems = [
   { href: "/admin/users", label: "用户管理", icon: Users },
   { href: "/admin/articles", label: "文章管理", icon: FileText },
+  { href: "/admin/theme", label: "主题管理", icon: Palette },
 ];
 
 export default function AdminLayout({

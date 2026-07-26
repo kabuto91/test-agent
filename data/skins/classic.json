@@ -1,0 +1,50 @@
+{
+  "id": "classic",
+  "name": "旧报",
+  "description": "复古印刷风——米黄纸色，暗红点缀，粗边框行式卡片，像翻阅旧报纸",
+  "tokens": {
+    "colors": {
+      "base": { "bg": "#f2ede4", "text": "#2c2416", "muted": "#a09888", "border": "#d4c9b8" },
+      "primary": { "DEFAULT": "#a23b2c", "hover": "#822e21", "light": "#f8ece8" },
+      "accent": { "DEFAULT": "#7d6b4a", "hover": "#5f5036" },
+      "surface": { "card": "#faf7f2", "sidebar": "#faf7f2", "header": "#f2ede4", "footer": "#2c2416" }
+    },
+    "typography": {
+      "heading": { "family": "\"Noto Serif SC\", serif", "weight": 700, "scale": [2.75, 2, 1.5, 1.125], "letterSpacing": "0.03em", "transform": "none" },
+      "body": { "family": "\"Noto Serif SC\", serif", "size": "0.9375rem", "lineHeight": 1.85 },
+      "mono": { "family": "\"Noto Sans Mono\", monospace" }
+    },
+    "spacing": {
+      "container": { "maxWidth": "78rem", "padding": "0 2rem" },
+      "gap": { "xs": "0.5rem", "sm": "1rem", "md": "1.75rem", "lg": "2.5rem" },
+      "section": { "top": "3rem", "bottom": "3rem" }
+    },
+    "effects": {
+      "radius": { "sm": "2px", "md": "4px", "lg": "6px", "full": "9999px" },
+      "shadow": { "card": "none", "elevated": "none" },
+      "blur": "0",
+      "borderWidth": "2px",
+      "borderStyle": "solid"
+    },
+    "decorations": {
+      "dividerStyle": "solid",
+      "dividerHeight": "1px",
+      "heroOverlay": false,
+      "cardBorder": true,
+      "headerBorder": true
+    }
+  },
+  "layout": {
+    "home": { "template": "sidebar-right", "hero": false, "columns": 1, "sidebarWidth": "20rem", "contentWidth": "1fr" },
+    "article": { "template": "standard", "showToc": true }
+  },
+  "slots": {
+    "header": { "variant": "sticky", "fullWidth": true, "showSearch": true },
+    "article-card": { "variant": "row", "showImage": true, "showExcerpt": true, "imageAspectRatio": "4/3", "hoverEffect": "border", "border": true },
+    "sidebar": { "position": "right", "variant": "bordered", "sections": ["categories", "tags", "recent"] },
+    "hero": { "style": "minimal", "showSearch": false, "align": "left" },
+    "footer": { "variant": "detailed", "border": true },
+    "pagination": { "variant": "numbers", "align": "center" }
+  },
+  "css": "::selection { background: #f8ece8; color: #2c2416; } html { scroll-behavior: smooth; } img { filter: sepia(0.15) contrast(0.95); }"
+}

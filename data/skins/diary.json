@@ -1,0 +1,49 @@
+{
+  "id": "diary",
+  "name": "手札",
+  "description": "手工温度——米色纸纹感，宽字距衬线，暖褐点缀，像手写日记本",
+  "tokens": {
+    "colors": {
+      "base": { "bg": "#faf5ed", "text": "#3c3530", "muted": "#b5aba0", "border": "#e6ddd2" },
+      "primary": { "DEFAULT": "#c44536", "hover": "#a3372a", "light": "#fdf0ed" },
+      "accent": { "DEFAULT": "#2d6a4f", "hover": "#1b4332" },
+      "surface": { "card": "#fefcf9", "sidebar": "#f5efe6", "header": "#faf5ed", "footer": "#3c3530" }
+    },
+    "typography": {
+      "heading": { "family": "\"Noto Serif SC\", serif", "weight": 500, "scale": [2.25, 1.75, 1.375, 1.125], "letterSpacing": "0.08em", "transform": "none" },
+      "body": { "family": "\"Noto Serif SC\", serif", "size": "0.9375rem", "lineHeight": 2 },
+      "mono": { "family": "\"Noto Sans Mono\", monospace" }
+    },
+    "spacing": {
+      "container": { "maxWidth": "56rem", "padding": "0 2rem" },
+      "gap": { "xs": "0.75rem", "sm": "1.25rem", "md": "2rem", "lg": "3.5rem" },
+      "section": { "top": "3rem", "bottom": "3rem" }
+    },
+    "effects": {
+      "radius": { "sm": "8px", "md": "12px", "lg": "20px", "full": "9999px" },
+      "shadow": { "card": "0 2px 8px rgba(60,53,48,0.06)", "elevated": "0 6px 24px rgba(60,53,48,0.1)" },
+      "blur": "0",
+      "borderWidth": "1px",
+      "borderStyle": "dashed"
+    },
+    "decorations": {
+      "dividerStyle": "dashed",
+      "dividerHeight": "1px",
+      "heroOverlay": false,
+      "cardBorder": true,
+      "headerBorder": false
+    }
+  },
+  "layout": {
+    "home": { "template": "timeline", "hero": false, "columns": 1 },
+    "article": { "template": "standard", "showToc": false }
+  },
+  "slots": {
+    "header": { "variant": "centered", "fullWidth": false, "showSearch": false },
+    "article-card": { "variant": "timeline", "showImage": false, "showExcerpt": true, "hoverEffect": "none" },
+    "sidebar": { "position": "none", "variant": "minimal", "sections": [] },
+    "hero": { "style": "minimal", "showSearch": false, "align": "center" },
+    "footer": { "variant": "simple", "border": false }
+  },
+  "css": "::selection { background: #fdf0ed; color: #3c3530; } html { scroll-behavior: smooth; }"
+}

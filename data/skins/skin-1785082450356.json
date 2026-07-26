@@ -1,0 +1,139 @@
+{
+  "name": "漫次元",
+  "description": "波普漫画风，高饱和撞色、粗黑描边与硬阴影，充满活力的二次元视觉体验",
+  "tokens": {
+    "colors": {
+      "base": {
+        "bg": "#FFFDF5",
+        "text": "#1A1A1A",
+        "muted": "#7A7A7A",
+        "border": "#1A1A1A"
+      },
+      "primary": {
+        "DEFAULT": "#FF3366",
+        "hover": "#E62E5C",
+        "light": "#FFE0E9"
+      },
+      "accent": {
+        "DEFAULT": "#00D2FF",
+        "hover": "#00B8E6"
+      },
+      "surface": {
+        "card": "#FFFFFF",
+        "sidebar": "#FFE600",
+        "header": "#FF3366",
+        "footer": "#1A1A1A"
+      }
+    },
+    "typography": {
+      "heading": {
+        "family": "'ZCOOL KuaiLe', 'Bangers', cursive",
+        "weight": 400,
+        "scale": [
+          2.5,
+          1.8,
+          1.4,
+          1.15
+        ],
+        "letterSpacing": "0.02em",
+        "transform": "none"
+      },
+      "body": {
+        "family": "'Noto Sans SC', 'Fredoka', sans-serif",
+        "size": "1rem",
+        "lineHeight": 1.75
+      },
+      "mono": {
+        "family": "'Fira Code', monospace"
+      }
+    },
+    "spacing": {
+      "container": {
+        "maxWidth": "1200px",
+        "padding": "0 2rem"
+      },
+      "gap": {
+        "xs": "0.5rem",
+        "sm": "1rem",
+        "md": "1.5rem",
+        "lg": "2.5rem"
+      },
+      "section": {
+        "top": "4rem",
+        "bottom": "4rem"
+      }
+    },
+    "effects": {
+      "radius": {
+        "sm": "12px",
+        "md": "18px",
+        "lg": "28px",
+        "full": "9999px"
+      },
+      "shadow": {
+        "card": "5px 5px 0px #1A1A1A",
+        "elevated": "8px 8px 0px #1A1A1A"
+      },
+      "blur": "0",
+      "borderWidth": "3px",
+      "borderStyle": "solid"
+    },
+    "decorations": {
+      "dividerStyle": "dashed",
+      "dividerHeight": "3px",
+      "heroOverlay": true,
+      "cardBorder": true,
+      "headerBorder": true
+    }
+  },
+  "layout": {
+    "home": {
+      "template": "masonry",
+      "hero": true,
+      "columns": 3
+    },
+    "article": {
+      "template": "standard",
+      "showToc": false
+    }
+  },
+  "slots": {
+    "header": {
+      "variant": "sticky",
+      "fullWidth": true,
+      "showSearch": true
+    },
+    "article-card": {
+      "variant": "card",
+      "showImage": true,
+      "showExcerpt": true,
+      "imageAspectRatio": "4/3",
+      "border": true,
+      "hoverEffect": "lift"
+    },
+    "sidebar": {
+      "position": "right",
+      "variant": "bordered",
+      "sections": [
+        "categories",
+        "tags",
+        "recent"
+      ]
+    },
+    "hero": {
+      "style": "split",
+      "showSearch": false,
+      "align": "center",
+      "overlay": true
+    },
+    "footer": {
+      "variant": "detailed",
+      "border": true
+    },
+    "pagination": {
+      "variant": "numbers",
+      "align": "center"
+    }
+  },
+  "id": "skin-1785082450356"
+}

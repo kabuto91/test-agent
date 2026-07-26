@@ -1,0 +1,50 @@
+{
+  "id": "pitch",
+  "name": "鎏金",
+  "description": "奢华质感——深海军蓝底，香槟金点缀，玻璃态卡片，像高端品牌发布会",
+  "tokens": {
+    "colors": {
+      "base": { "bg": "#0c0f1a", "text": "#f0ede6", "muted": "#6b6a75", "border": "#1e2235" },
+      "primary": { "DEFAULT": "#c9a84c", "hover": "#b8953a", "light": "#1f1a10" },
+      "accent": { "DEFAULT": "#e8b669", "hover": "#d4a45a" },
+      "surface": { "card": "rgba(22, 26, 45, 0.85)", "sidebar": "#141729", "header": "transparent", "footer": "#080a12" }
+    },
+    "typography": {
+      "heading": { "family": "\"Noto Serif SC\", serif", "weight": 700, "scale": [3.5, 2.25, 1.5, 1.125], "letterSpacing": "0.06em", "transform": "none" },
+      "body": { "family": "\"Noto Sans SC\", sans-serif", "size": "1rem", "lineHeight": 1.8 },
+      "mono": { "family": "\"Noto Sans Mono\", monospace" }
+    },
+    "spacing": {
+      "container": { "maxWidth": "72rem", "padding": "0 2rem" },
+      "gap": { "xs": "0.75rem", "sm": "1.25rem", "md": "2rem", "lg": "3.5rem" },
+      "section": { "top": "5rem", "bottom": "5rem" }
+    },
+    "effects": {
+      "radius": { "sm": "8px", "md": "16px", "lg": "24px", "full": "9999px" },
+      "shadow": { "card": "0 8px 32px rgba(201,168,76,0.08)", "elevated": "0 12px 48px rgba(201,168,76,0.15)" },
+      "blur": "20px",
+      "borderWidth": "1px",
+      "borderStyle": "solid"
+    },
+    "decorations": {
+      "dividerStyle": "gradient",
+      "dividerHeight": "1px",
+      "heroOverlay": true,
+      "cardBorder": true,
+      "headerBorder": false
+    }
+  },
+  "layout": {
+    "home": { "template": "landing", "hero": true, "columns": 1 },
+    "article": { "template": "standard", "showToc": true }
+  },
+  "slots": {
+    "header": { "variant": "overlay", "fullWidth": true, "showSearch": false },
+    "article-card": { "variant": "featured", "showImage": true, "showExcerpt": true, "imageAspectRatio": "21/9", "hoverEffect": "glow", "border": true },
+    "sidebar": { "position": "none", "variant": "minimal", "sections": [] },
+    "hero": { "style": "gradient", "showSearch": true, "align": "center", "overlay": true },
+    "footer": { "variant": "minimal", "border": false },
+    "pagination": { "variant": "infinite", "align": "center" }
+  },
+  "css": "::selection { background: #c9a84c; color: #0c0f1a; } html { scroll-behavior: smooth; } @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }"
+}

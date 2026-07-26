@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Article {
+  id        String   @id @default(cuid())
+  title     String
+  content   String
+  excerpt   String?
+  coverImage String?
+  category  String   @default("未分类")
+  tags      String   @default("[]")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  juejinId String? @unique
+  csdnId   String?
+
+  juejinViewCount   Int?
+  juejinDiggCount   Int?
+  juejinCommentCount Int?
+
+  source String @default("local")
+}
